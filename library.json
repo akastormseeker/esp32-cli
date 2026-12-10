@@ -1,0 +1,12 @@
+{
+    "name": "esp32-cli",
+    "version": "1.0.0",
+    "description": "Reusable command-line interface for ESP32 projects",
+    "keywords": ["cli", "esp32", "serial", "commands"],
+    "frameworks": ["arduino"],
+    "platforms": "*",
+    "license": "MIT",
+    "build": {
+        "srcDir": "src"
+    }
+}

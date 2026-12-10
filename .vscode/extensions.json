@@ -1,0 +1,9 @@
+{
+    "recommendations": [
+        "Jason2866.esp-decoder"
+    ],
+    "unwantedRecommendations": [
+        "ms-vscode.cpptools-extension-pack",
+        "pioarduino.pioarduino-ide"
+    ]
+}
