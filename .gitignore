@@ -1,0 +1,37 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# Build artifacts
+build/
+dist/
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.a
+
+# Python (PlatformIO tooling)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
